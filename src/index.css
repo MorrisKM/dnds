@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Neucha&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+.app{
+  font-family: "Neucha", cursive;
+}
+
+@media (max-width: 800px) {
+  .heading {
+    margin: 15px 0;
+    font-size: 35px;
+  }
+  .todo {
+    width: 100%;
+  }
+  .container {
+    flex-direction: column;
+  }
+}
+
+.icon{
+  margin-left: 10px;
+  font-size: 25px;
+  cursor: pointer
+}
+
